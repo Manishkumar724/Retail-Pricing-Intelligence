@@ -1,5 +1,7 @@
 # Retail Pricing Intelligence – Data-Driven Product Pricing & Profitability Analysis
 
+**Live Application:** [https://retail-pricing-intelligence.streamlit.app/](https://retail-pricing-intelligence.streamlit.app/)
+
 ## 1. Project Overview
 **Retail Pricing Intelligence** is an end-to-end Business Analytics and Data Engineering web application built with **Python, Pandas, SQLite, Plotly, and Streamlit**. It enables retail pricing teams to evaluate historical product revenue, audit SKU-level profitability, benchmark prices against competitors, test promotional discount impacts, and calculate transparent rule-based selling prices.
 

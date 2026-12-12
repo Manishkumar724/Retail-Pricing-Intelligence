@@ -9,12 +9,14 @@ import plotly.graph_objects as go
 import streamlit as st
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+APP_DIR = Path(__file__).resolve().parent.parent
+for _p in (str(PROJECT_ROOT), str(APP_DIR)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
 
 st.set_page_config(page_title="Price Estimator | Retail Pricing Intelligence", page_icon="🧮", layout="wide")
 
-from app.common import (
+from common import (
     apply_custom_css,
     get_master_data,
     render_kpi_card,

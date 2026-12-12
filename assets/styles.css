@@ -130,5 +130,13 @@ h1, h2, h3, h4 {
 /* Sidebar refinement */
 section[data-testid="stSidebar"] {
     background-color: #FFFFFF;
+    color: #1E293B;
     border-right: 1px solid #E2E8F0;
+}
+
+section[data-testid="stSidebar"] a,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] p {
+    color: #1E293B;
 }

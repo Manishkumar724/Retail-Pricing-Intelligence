@@ -1,0 +1,11 @@
+Step,Filter_Rule,Independent_Matching_Records,Sequential_Records_Removed,Remaining_Records
+0. Original Dataset,Raw input records,75000,0,75000
+1. Cancelled Invoices,Remove InvoiceNo starting with 'C',0,0,75000
+2. Non-Positive Quantity,Remove Quantity <= 0 or NaN,0,0,75000
+3. Non-Positive UnitPrice,Remove UnitPrice <= 0 or NaN,0,0,75000
+4. Missing Description,Remove null or blank Description,0,0,75000
+5. Missing StockCode,Remove null or blank StockCode,0,0,75000
+6. Invalid InvoiceDate,Remove unparseable InvoiceDate,0,0,75000
+7. Exact Duplicates,Remove exact duplicate rows,0,0,75000
+8. Non-Merchandise Exclusion,"Flagged & excluded non-merchandise StockCodes (POST, DOT, M, D, S, BANK CHARGES, C2, AMAZONFEE, CRUK, PADS)",313,313,74687
+9. Final Validated Dataset,Missing CustomerID preserved: 18750; Remaining duplicates: 0,74687,313,74687
